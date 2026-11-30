@@ -1,13 +1,60 @@
-- 👋 Hi, I’m @Alphonse assumani
-- 👀 I’m interested in Web development 
-- 🌱 I’m currently learning Appwrite,tailwind end react
-- 💞️ I’m looking to collaborate to improve in experience in web ecosystem 
-- 📫 Reach me at alphonseasu@outlook.com || alphonseasu@icloud.com
-- 😄 Pronouns: ...
-- ⚡ Fun fact:
-        
+<h1 align="center">Bulelela Assumani Alphonse</h1>
 
-<!---
-Alpha2k19/Alpha2k19 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center">
+  <em>Développeur web · Apprenti pentester · Congo DR 🇨🇩</em>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Alpha2k19?tab=repositories"><img alt="Repos" src="https://img.shields.io/badge/repos-18-181717?logo=github"></a>
+  <img alt="Focus" src="https://img.shields.io/badge/focus-web%20%2B%20security-blueviolet">
+  <img alt="Stack" src="https://img.shields.io/badge/stack-JS%20%7C%20React%20%7C%20Node-green?logo=javascript">
+</p>
+
+### 🧭 À propos
+
+- 🔭 Je construis des apps web (React/Next.js, Tailwind) et je m'entraîne à la sécurité offensive sur des cibles légales (labs OWASP Juice Shop)
+- 🛡️ En cours : chaîne pentest structurée — audit → attaque → rapport (repo [hermes-workbench](https://github.com/Alpha2k19/hermes-workbench), privé)
+- 🌱 Actuellement : Appwrite, Tailwind, React + fondamentaux OWASP
+- ⚡ Fun fact : j'ai classé un système solaire 3D interactif en Three.js avant d'apprendre à casser des applis web — [Solar_System](https://github.com/Alpha2k19/Solar_System)
+
+### 🛠️ Stack
+
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white)
+![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
+![Three.js](https://img.shields.io/badge/-Three.js-black?logo=three.js)
+![Appwrite](https://img.shields.io/badge/-Appwrite-F02E65?logo=appwrite&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black)
+
+### 📌 Projets choisis
+
+| Projet | Quoi |
+|---|---|
+| [Solar_System](https://github.com/Alpha2k19/Solar_System) | Système solaire 3D interactif — Three.js, planètes, astéroïdes, effets météores |
+| [My-portFolio](https://github.com/Alpha2k19/My-portFolio) | Portfolio personnel |
+| [ERP-CRM](https://github.com/Alpha2k19/ERP-CRM) | Fork suivi — ERP/CRM open source Node+React |
+| [unslop](https://github.com/Alpha2k19/unslop) | Expérimentations JS |
+
+### 📈 Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Alpha2k19&show_icons=true&hide_border=true&theme=tokyonight" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alpha2k19&layout=compact&hide_border=true&theme=tokyonight" height="150"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Alpha2k19&hide_border=true&theme=tokyonight" height="150"/>
+</p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Alpha2k19&margin.w=8&no-frame=true&theme=tokyonight" width="60%"/>
+</p>
+
+### 📫 Contact
+
+[![Outlook](https://img.shields.io/badge/alphonseasu@outlook.com-0078D4?logo=microsoftoutlook&logoColor=white)](mailto:alphonseasu@outlook.com)
+[![iCloud](https://img.shields.io/badge/alphonseasu@icloud.com-3693F3?logo=icloud&logoColor=white)](mailto:alphonseasu@icloud.com)
+
+---
+
+<p align="center"><sub>Dernière mise à jour : nov. 2026</sub></p>

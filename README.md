@@ -34,11 +34,6 @@
 ### 📈 Stats
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Alpha2k19&show_icons=true&hide_border=true&theme=tokyonight" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Alpha2k19&show_icons=true&hide_border=true&theme=default" />
-  <img alt="stats" src="https://github-readme-stats.vercel.app/api?username=Alpha2k19&show_icons=true&hide_border=true&theme=tokyonight" height="150"/>
-</picture>
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Alpha2k19&layout=compact&hide_border=true&theme=tokyonight" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Alpha2k19&layout=compact&hide_border=true&theme=default" />
   <img alt="top langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alpha2k19&layout=compact&hide_border=true&theme=tokyonight" height="150"/>

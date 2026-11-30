@@ -15,7 +15,7 @@
 - 🔭 Je construis des apps web (React/Next.js, Tailwind) 
 - 🛡️ En cours : chaîne pentest structurée — audit → attaque → rapport
 - 🌱 Actuellement :Next.js, Supabase, Linux, Tailwind, React + fondamentaux OWASP
-- ⚡ Fun fact : j'ai classé un système solaire 3D interactif en Three.js avant d'apprendre à casser des applis web — [Solar_System](https://github.com/Alpha2k19/Solar_System)
+- ⚡ Fun fact : j'ai classé un système solaire 3D interactif en Three.js avant d'apprendre à casser des applis web
 
 ### 🛠️ Stack
 
@@ -51,16 +51,6 @@
   </picture>
 </p>
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Alpha2k19&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Alpha2k19&theme=default" />
-    <img alt="repos per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Alpha2k19&theme=tokyonight" width="49%" max-width="350px"/>
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Alpha2k19&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Alpha2k19&theme=default" />
-    <img alt="productive time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Alpha2k19&theme=tokyonight" width="49%" max-width="350px"/>
-  </picture>
 </p>
 
 ### 📫 Contact

@@ -44,7 +44,23 @@
   <img alt="streak" src="https://streak-stats.demolab.com?user=Alpha2k19&hide_border=true&theme=tokyonight" height="150"/>
 </picture>
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Alpha2k19&margin.w=8&no-frame=true&theme=tokyonight&column=6" width="100%" max-width="720px"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Alpha2k19&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Alpha2k19&theme=default" />
+    <img alt="profile summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Alpha2k19&theme=tokyonight" width="100%" max-width="720px"/>
+  </picture>
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Alpha2k19&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Alpha2k19&theme=default" />
+    <img alt="repos per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Alpha2k19&theme=tokyonight" width="49%" max-width="350px"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Alpha2k19&theme=tokyonight" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Alpha2k19&theme=default" />
+    <img alt="productive time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Alpha2k19&theme=tokyonight" width="49%" max-width="350px"/>
+  </picture>
 </p>
 
 ### 📫 Contact

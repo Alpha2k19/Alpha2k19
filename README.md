@@ -25,21 +25,31 @@
 ![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
 ![Three.js](https://img.shields.io/badge/-Three.js-black?logo=three.js)
 ![Appwrite](https://img.shields.io/badge/-Appwrite-F02E65?logo=appwrite&logoColor=white)
+![Next.js](https://img.shields.io/badge/-Next.js-black?logo=next.js&logoColor=white)
+![Supabase](https://img.shields.io/badge/-Supabase-3FCF8E?logo=supabase&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black)
 
 
 ### 📈 Stats
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Alpha2k19&show_icons=true&hide_border=true&theme=tokyonight" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Alpha2k19&show_icons=true&hide_border=true&theme=default" />
+  <img alt="stats" src="https://github-readme-stats.vercel.app/api?username=Alpha2k19&show_icons=true&hide_border=true&theme=tokyonight" height="150"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Alpha2k19&layout=compact&hide_border=true&theme=tokyonight" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Alpha2k19&layout=compact&hide_border=true&theme=default" />
+  <img alt="top langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alpha2k19&layout=compact&hide_border=true&theme=tokyonight" height="150"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Alpha2k19&hide_border=true&theme=tokyonight" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Alpha2k19&hide_border=true&theme=default" />
+  <img alt="streak" src="https://streak-stats.demolab.com?user=Alpha2k19&hide_border=true&theme=tokyonight" height="150"/>
+</picture>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Alpha2k19&show_icons=true&hide_border=true&theme=tokyonight" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alpha2k19&layout=compact&hide_border=true&theme=tokyonight" height="150"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Alpha2k19&hide_border=true&theme=tokyonight" height="150"/>
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Alpha2k19&margin.w=8&no-frame=true&theme=tokyonight" width="60%"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=Alpha2k19&margin.w=8&no-frame=true&theme=tokyonight&column=6" width="100%" max-width="720px"/>
 </p>
 
 ### 📫 Contact

@@ -12,9 +12,9 @@
 
 ### 🧭 À propos
 
-- 🔭 Je construis des apps web (React/Next.js, Tailwind) et je m'entraîne à la sécurité offensive sur des cibles légales (labs OWASP Juice Shop)
-- 🛡️ En cours : chaîne pentest structurée — audit → attaque → rapport (repo [hermes-workbench](https://github.com/Alpha2k19/hermes-workbench), privé)
-- 🌱 Actuellement : Appwrite, Tailwind, React + fondamentaux OWASP
+- 🔭 Je construis des apps web (React/Next.js, Tailwind) 
+- 🛡️ En cours : chaîne pentest structurée — audit → attaque → rapport
+- 🌱 Actuellement :Next.js, Supabase, Linux, Tailwind, React + fondamentaux OWASP
 - ⚡ Fun fact : j'ai classé un système solaire 3D interactif en Three.js avant d'apprendre à casser des applis web — [Solar_System](https://github.com/Alpha2k19/Solar_System)
 
 ### 🛠️ Stack

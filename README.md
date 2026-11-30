@@ -44,11 +44,6 @@
   <img alt="streak" src="https://streak-stats.demolab.com?user=Alpha2k19&hide_border=true&theme=tokyonight" height="150"/>
 </picture>
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Alpha2k19&theme=tokyonight" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Alpha2k19&theme=default" />
-    <img alt="profile summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Alpha2k19&theme=tokyonight" width="100%" max-width="720px"/>
-  </picture>
 </p>
 <p align="center">
 </p>

@@ -28,14 +28,6 @@
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black)
 
-### 📌 Projets choisis
-
-| Projet | Quoi |
-|---|---|
-| [Solar_System](https://github.com/Alpha2k19/Solar_System) | Système solaire 3D interactif — Three.js, planètes, astéroïdes, effets météores |
-| [My-portFolio](https://github.com/Alpha2k19/My-portFolio) | Portfolio personnel |
-| [ERP-CRM](https://github.com/Alpha2k19/ERP-CRM) | Fork suivi — ERP/CRM open source Node+React |
-| [unslop](https://github.com/Alpha2k19/unslop) | Expérimentations JS |
 
 ### 📈 Stats
 
